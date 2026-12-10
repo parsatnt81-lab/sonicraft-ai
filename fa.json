@@ -1,0 +1,6 @@
+{
+  "nav": {"dashboard":"داشبورد","generator":"تولید صدا","projects":"پروژه‌ها","library":"کتابخانه صدا","settings":"تنظیمات","newProject":"پروژه جدید"},
+  "common": {"appName":"SONICRAFT AI","workspace":"استودیوی طراحی صدا","search":"جستجو در پروژه‌ها و صداها","credits":"اعتبار باقی‌مانده","language":"زبان","persian":"فارسی","english":"English","comingSoon":"به‌زودی","demo":"حالت نمایشی"},
+  "dashboard": {"greeting":"به استودیوی صدای خودت خوش آمدی","subtitle":"ایده‌ات را به یک تجربه صوتی حرفه‌ای تبدیل کن.","quickCreate":"از کجا شروع کنیم؟","promptPlaceholder":"صدایی که در ذهن داری توصیف کن...","generate":"ساخت افکت صوتی","recent":"فعالیت‌های اخیر","projects":"پروژه‌های اخیر","scene":"طراحی صدای صحنه","video":"تبدیل ویدئو به صدا","foley":"استودیوی فولی","editor":"ویرایشگر صوت"},
+  "generator": {"title":"استودیوی تولید صدا","subtitle":"با توصیف دقیق، افکت صوتی موردنظرت را خلق کن.","prompt":"توصیف صدا","duration":"مدت زمان","variations":"تعداد خروجی","category":"دسته‌بندی","realism":"واقع‌گرایی","submit":"تولید صدا","notice":"برای تولید واقعی، اتصال سرویس تولید صدا و تنظیم کلید API لازم است."}
+}

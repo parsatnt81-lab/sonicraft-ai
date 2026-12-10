@@ -1,0 +1,6 @@
+{
+  "nav": {"dashboard":"Dashboard","generator":"Sound Generator","projects":"Projects","library":"Sound Library","settings":"Settings","newProject":"New project"},
+  "common": {"appName":"SONICRAFT AI","workspace":"Sound Design Studio","search":"Search projects and sounds","credits":"Credits remaining","language":"Language","persian":"فارسی","english":"English","comingSoon":"Coming soon","demo":"Demo mode"},
+  "dashboard": {"greeting":"Welcome to your sound studio","subtitle":"Turn your ideas into professional audio experiences.","quickCreate":"What would you like to create?","promptPlaceholder":"Describe the sound you have in mind...","generate":"Create sound effect","recent":"Recent activity","projects":"Recent projects","scene":"Scene sound design","video":"Video to sound","foley":"Foley studio","editor":"Audio editor"},
+  "generator": {"title":"AI Sound Generator","subtitle":"Describe it precisely. Create the sound you imagine.","prompt":"Sound description","duration":"Duration","variations":"Variations","category":"Category","realism":"Realism","submit":"Generate sound","notice":"Connect an audio generation provider and API key to enable real generation."}
+}
